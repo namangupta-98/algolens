@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #080b14;
+  --surface: #0d1120;
+  --surface2: #121828;
+  --border: #1c2236;
+  --border2: #252e48;
+  --accent: #4f8eff;
+  --green: #22d38a;
+  --amber: #f5a623;
+  --red: #ff4f6e;
+  --purple: #a855f7;
+  --text: #e8edf8;
+  --muted: #4a5470;
+  --muted2: #7880a0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  height: 100%;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border2);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+.monaco-editor .current-line-highlight {
+  background: rgba(79, 142, 255, 0.08) !important;
+  border-left: 2px solid var(--accent) !important;
+}
+
+@keyframes flash-amber {
+  0% {
+    background-color: rgba(245, 166, 35, 0.18);
+  }
+  100% {
+    background-color: rgba(245, 166, 35, 0.05);
+  }
+}
+.animate-flash-amber {
+  animation: flash-amber 0.5s ease-out forwards;
+}
